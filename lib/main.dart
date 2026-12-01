@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'screens/catalog_screen.dart';
 import 'screens/login_screen.dart';
 import 'utils/routes.dart';
 
@@ -19,6 +20,7 @@ class MyApp extends StatelessWidget {
       initialRoute: AppRoutes.login,
       routes: {
         AppRoutes.login: (context) => const LoginScreen(),
+        AppRoutes.catalog: (context) => const CatalogScreen(),
       },
     );
   }
